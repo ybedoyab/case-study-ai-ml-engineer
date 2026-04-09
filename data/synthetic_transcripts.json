@@ -1,0 +1,152 @@
+[
+  {
+    "call_id": "TWH-2026-00500",
+    "call_type": "appointment_scheduling",
+    "duration_seconds": 300,
+    "rep_id": "REP-0078",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Adequate call.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Hello, how can I help?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "I need help."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00501",
+    "call_type": "insurance_verification",
+    "duration_seconds": 300,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Adequate call.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Hello, how can I help?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "I need help."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00502",
+    "call_type": "billing_inquiry",
+    "duration_seconds": 300,
+    "rep_id": "REP-0015",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Adequate call.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Hello, how can I help?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "I need help."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00503",
+    "call_type": "prescription_refill",
+    "duration_seconds": 300,
+    "rep_id": "REP-0042",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Adequate call.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Hello, how can I help?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "I need help."
+      }
+    ]
+  },
+  {
+    "call_id": "TWH-2026-00504",
+    "call_type": "clinical_triage",
+    "duration_seconds": 300,
+    "rep_id": "REP-0056",
+    "patient_satisfaction_score": 4.0,
+    "ground_truth_qa": {
+      "overall_score": 3.8,
+      "reviewer_notes": "Adequate call.",
+      "dimension_scores": {
+        "greeting_identity_verification": 4,
+        "empathy_tone": 4,
+        "accuracy_completeness": 4,
+        "protocol_adherence": 3,
+        "closing_next_steps": 4
+      }
+    },
+    "transcript": [
+      {
+        "timestamp": "00:00:02",
+        "speaker": "rep",
+        "text": "Hello, how can I help?"
+      },
+      {
+        "timestamp": "00:00:05",
+        "speaker": "patient",
+        "text": "I need help."
+      }
+    ]
+  }
+]
